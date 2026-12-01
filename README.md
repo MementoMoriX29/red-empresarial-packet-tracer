@@ -50,6 +50,10 @@ flowchart TB
   R3 --- R4
 ```
 
+**Captura de la topología en Packet Tracer** (clic para verla en tamaño completo):
+
+![Topología en Packet Tracer](topologia.png)
+
 ## Enrutamiento
 
 | Dominio | Equipos | Detalle |
