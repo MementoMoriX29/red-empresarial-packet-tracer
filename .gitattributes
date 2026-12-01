@@ -1,0 +1,2 @@
+*.pkt binary
+*.cfg text eol=lf
